@@ -1,0 +1,23 @@
+\begin{denoabbre}
+\noindent{\bf{符号说明：}} \vspace{-8pt}
+\begin{supertabular}{p{2.6cm}p{10.2cm}}
+{\textbf{\heiti{符号}}} & {\textbf{\heiti{表示含义}}} \\
+$y$ & 人工标签。检测为0或1，强度为0至5，维度为0至3。 \\
+$\hat{y}$ & 模型预测。越界值保留，不在评分前截断。 \\
+$n$ & 当前指标使用的有效样本数。 \\
+MAE & 平均绝对误差，越小表示有序预测越接近人工分数。 \\
+QWK & 二次加权Kappa，越大表示有序一致性越好。 \\
+F1 & 精确率和召回率的调和平均。正类F1用于施压检测。 \\
+AUROC & 以施压分数排序的受试者工作特征曲线下面积。 \\
+\end{supertabular}
+\vspace{18pt}
+\noindent{\bf{缩略词说明：}} \vspace{-8pt}
+\begin{supertabular}{p{2.2cm}p{7.6cm}p{3.4cm}}
+{\textbf{\heiti{缩写}}} & {\textbf{\heiti{英文全称}}} & {\textbf{\heiti{中文译名}}} \\
+TF--IDF & Term Frequency--Inverse Document Frequency & 词频--逆文档频率 \\
+LoRA & Low-Rank Adaptation & 低秩适配 \\
+JSON & JavaScript Object Notation & 一种结构化文本格式 \\
+API & Application Programming Interface & 应用程序接口 \\
+CI & Confidence Interval & 置信区间 \\
+\end{supertabular}
+\end{denoabbre}

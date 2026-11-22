@@ -1,0 +1,19 @@
+\begin{abstract}
+对话中的施压并不等于出现了辱骂或毒性词。同样是请求对方留下，直接说明需要和把拒绝说成不关心家庭，对听者的约束并不相同。只判断一段对话是否存在施压，不能说明施压通过何种策略表达，也不能说明指令力度、选择限制和情绪压力分别有多强。现有公开资源多覆盖操纵、毒性或说服技术中的一部分，较少同时提供施压存在性、强度、影响策略和表达维度四层标签，也较少把普通请求和理性劝说作为对照。
+
+本文设计并实现了一套面向英文日常对话的施压行为细粒度识别与评测系统。系统把数据构建、标注导入、质量校验、固定划分、模型接入和四任务评分连接为可复现流程。数据包含4066条围绕日常交互场景整理的英文对话，不将其作为真实聊天记录。二十名具备英文对话阅读能力的计算机专业研究生按统一说明独立标注，每条对话由一人完成。标签包括施压有无、0至5级强度、十五类非互斥影响策略，以及指令力度、选择限制、规范压力、情绪压力、欺骗性、毒性和直接性七个0至3级维度。
+
+在固定的634条测试对话上，三个零样本语言模型和两个词法监督基线的施压检测AUROC为0.947至0.958。策略宏平均F1为0.570至0.610，强度和维度预测对方法的区分比二分类更明显。匹配的Qwen3-4B低秩微调只带来很小的任务特定变化。结果表明，检测分数较高并不能说明模型已经理解施压的表达方式。系统输出覆盖率、置信区间和普通请求误报，供后续复核标注一致性和改进细粒度模型使用。
+
+\hspace{0em}\keywords{对话施压，影响策略，细粒度标注，评测系统，文本分类}
+\end{abstract}
+
+\begin{englishabstract}
+Pressure in dialogue is not the same as the presence of insults or toxic words. A direct request and a statement that makes refusal morally costly can ask for the same action while imposing different constraints. A binary label records whether pressure is present, but it does not describe the strategy or the degree of directive force, option constraint, and emotional pressure. Public resources usually cover manipulation, toxicity, or persuasion techniques separately. They rarely provide pressure presence, intensity, influence strategies, and expression dimensions together, and they rarely retain ordinary requests and reasoned persuasion as controls.
+
+This thesis designs and implements a fine-grained recognition and evaluation system for pressure in English everyday dialogue. The system connects data construction, annotation import, quality checks, a fixed split, model access, and four-task scoring in a reproducible workflow. The collection contains 4,066 English dialogues organized around everyday interaction scenarios. They are not treated as verbatim chat logs. Twenty computer science graduate students annotated non-overlapping batches independently, with one annotation per dialogue. The labels include binary pressure, a six-level intensity score, fifteen non-exclusive strategies, and seven ordinal dimensions.
+
+On 634 held-out dialogues, three zero-shot language models and two supervised lexical baselines obtain pressure AUROC between 0.947 and 0.958. Strategy macro-F1 remains between 0.570 and 0.610. Ordinal prediction separates the methods more clearly than detection. A matched Qwen3-4B low-rank fine-tuning run produces only small, task-specific changes. Strong detection scores therefore do not establish fine-grained understanding. The system reports coverage, confidence intervals, and false positives on ordinary requests for later agreement checks and model development.
+
+\hspace{0em}\englishkeywords{dialogue pressure, influence strategy, fine-grained annotation, evaluation system, text classification}
+\end{englishabstract}
